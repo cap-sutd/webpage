@@ -17,4 +17,5 @@ If you are developing a production application, we recommend using TypeScript wi
 
 ## Deploying Changes:
 npm run build
+
 npm run deploy
